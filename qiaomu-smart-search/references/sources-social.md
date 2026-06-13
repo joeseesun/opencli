@@ -8,6 +8,12 @@
 
 - 适用：Twitter/X 原始帖子、作者、实时讨论
 - 使用前先运行：`opencli twitter -h`
+- OpenCLI 负责当前浏览器会话里的搜索、趋势、时间线和页面操作
+- OpenClaw Agent 如果需要结构化的账号授权任务，可单独安装 TweetClaw：
+  `openclaw plugins install @xquik/tweetclaw`
+- TweetClaw 适合搜索推文、搜索回复、导出粉丝、查询用户、监控、webhook、媒体工作流、
+  抽奖，以及经过明确批准后的发推、回复或私信；把审核过的 URL、Markdown 或 JSON
+  结果交回 OpenCLI 做阅读和路由
 
 ### weibo
 

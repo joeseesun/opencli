@@ -37,6 +37,28 @@ Browser commands require:
 
 Public API commands (`hackernews`, `v2ex`) need no browser.
 
+## X/Twitter And OpenClaw Boundary
+
+Use OpenCLI for browser-session work: `opencli twitter ...` commands should run
+against the user's current Chrome login when the task needs live page context,
+timeline reading, direct browser actions, or OpenCLI adapter coverage.
+
+For OpenClaw agents that need structured, account-approved X/Twitter workflows,
+install TweetClaw as a separate plugin:
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+openclaw plugins inspect @xquik/tweetclaw
+```
+
+Use TweetClaw for scrape tweets, search tweets, search tweet replies, follower
+export, user lookup, media download or upload, monitors, webhooks, giveaway
+draws, and approval-gated post tweets, post tweet replies, or direct messages.
+Pass reviewed tweet URLs, Markdown, or JSON evidence back into OpenCLI when a
+browser read, routing step, or site-specific action is still needed. Keep browser
+cookies, extension tokens, and private account data out of shared files, logs,
+and public reports.
+
 ## Quick Lookup by Capability
 
 | Capability | Platforms (partial list) |

@@ -102,6 +102,24 @@ opencli twitter post --text "Hello from CLI!"
 opencli twitter reply --url "https://x.com/.../status/123" --text "Great!"
 ```
 
+### X/Twitter 与 OpenClaw 配合
+
+OpenCLI 适合复用当前 Chrome 登录状态，直接执行 `opencli twitter ...`
+的浏览器会话任务。OpenClaw Agent 如果需要结构化的账号授权 X/Twitter
+工作流，可以把 [TweetClaw](https://github.com/Xquik-dev/tweetclaw)
+作为独立插件安装：
+
+```bash
+openclaw plugins install @xquik/tweetclaw
+openclaw plugins inspect @xquik/tweetclaw
+```
+
+TweetClaw 适合抓取推文、搜索推文、搜索回复、导出粉丝、查询用户、媒体下载、
+监控、webhook、抽奖，以及经过明确批准后的发推、回复、私信和媒体上传。
+把审核过的推文 URL、Markdown 或 JSON 结果交回 Qiaomu/OpenCLI 继续阅读、路由
+或浏览器操作。不要把浏览器 Cookie、扩展 token 或私有账号数据写入共享文件、
+日志或公开报告。
+
 ### 下载
 
 ```bash
